@@ -1,0 +1,25 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Suite1" verbose="1">
+
+  <test name="Selenium tests">
+  
+  <groups>
+    <run>
+      <include name="smoke"/>
+    </run> 
+  </groups>
+  
+  
+  
+  
+    <classes>
+       <class name="SeleniumWebDriver.Saucedemologin01_06"/>
+       <class name="SeleniumWebDriver.RegisterTutorial01_06"/>
+       <class name="SeleniumWebDriver.TutorialLogin01_06"/>
+        <class name="SeleniumWebDriver.TestcaseGrouping02_06_26"/>
+    </classes>
+  </test>
+
+  
+</suite>
